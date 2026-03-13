@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+# Project specific
+/data/
+/parsers/__pycache__/
+*.csv
+*.json
+.DS_Store
+# Data files (tracked by DVC)
+data/*.csv
+data/photos/
+!data/.gitkeep
+
+# DVC
+.dvc/tmp
+.dvc/cache
+
+# Environment
+.env
+*.log
